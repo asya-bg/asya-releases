@@ -1,7 +1,7 @@
 {
  "version": "0.42.0",
- "sha256": "cc280bec5ce19ff5e470f56982d27caf20ea7989bfb5d057bf822359111c5615",
- "size": 4520592,
- "notes": "",
- "sig": "1bf46d3fdd7d00e88e458db63b6ece74146531765a0a217b7258ebba70e02d30b9a5782d5de87844d6a2a9af4121418c20e0d4a04b1c379948e8deefd2fce005"
+ "sha256": "82524d70844543fef570ff843a8913be6c4558e28edbcaf6b9d0a3b922d8ce0e",
+ "size": 4520595,
+ "notes": "• 0.42.0: наздоганяти рівнем, коли лобі втекло; звіти 01.12",
+ "sig": "fc856e054ea5102be58d7664a67c3238e84fe645789fdd9890139547b28432efc9fbc41914db3dac2e05bdfbc092a208e7957dda44db5ff146b64e2c5c3c6907"
 }
