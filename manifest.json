@@ -1,7 +1,7 @@
 {
- "version": "0.41.2",
- "sha256": "56a1dfbe9614d7053e598a9724be2c85b1addb8bfda9f41ee7c985f851041838",
- "size": 4516143,
- "notes": "• 0.41.2: віконце питання не вилазить за екран; без однакових варіантів",
- "sig": "f82255bb9b193cfdde57e61d272857819bb78a9040bc692c6b585b114d57d13feb150ebf375fea5b75be96b72f0837c3ad61167cfc03cb50def9895167c4c604"
+ "version": "0.42.0",
+ "sha256": "cc280bec5ce19ff5e470f56982d27caf20ea7989bfb5d057bf822359111c5615",
+ "size": 4520592,
+ "notes": "",
+ "sig": "1bf46d3fdd7d00e88e458db63b6ece74146531765a0a217b7258ebba70e02d30b9a5782d5de87844d6a2a9af4121418c20e0d4a04b1c379948e8deefd2fce005"
 }
