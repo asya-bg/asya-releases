@@ -1,7 +1,7 @@
 {
- "version": "0.42.0",
- "sha256": "82524d70844543fef570ff843a8913be6c4558e28edbcaf6b9d0a3b922d8ce0e",
- "size": 4520595,
- "notes": "• 0.42.0: наздоганяти рівнем, коли лобі втекло; звіти 01.12",
- "sig": "fc856e054ea5102be58d7664a67c3238e84fe645789fdd9890139547b28432efc9fbc41914db3dac2e05bdfbc092a208e7957dda44db5ff146b64e2c5c3c6907"
+ "version": "0.43.0",
+ "sha256": "768b8a12481dd922baa8473e4e29e6a9e96c145c1bbe4843c849f0fbbe83da85",
+ "size": 4520173,
+ "notes": "• 0.43.0: патч 37.2: свіжа база карт, нові бойові ефекти, швидше оновлення бази",
+ "sig": "a26bbd76317ba228bbc5ee9523e9bf2d5ec95f8d2ace35bada5a9dbf1ddb382174ab6ed492ea13d6b53c94c815867f7f0cea048bd676a344f349495e658ebd09"
 }
