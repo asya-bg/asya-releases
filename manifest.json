@@ -1,7 +1,7 @@
 {
- "version": "0.43.1",
- "sha256": "2d6d6eb0bcae7c84d4427a4328159e6b00721e76892378cd34151bd5f314903f",
- "size": 4522596,
- "notes": "• 0.43.1: лавка хрономалії: набір карт за хронум",
- "sig": "b698fe8d2896741aeec30bf57bb70910d16f6b0a3ccfd68c765dbe395959cd780a9868db600e9c3a1209c178cc35d874f05f17e781dba869ff211fe9e564bc03"
+ "version": "0.43.2",
+ "sha256": "a53448ea0a1782c46562b3b23a6ac708db728f71903e7a63f8c9f00092e6157d",
+ "size": 4524020,
+ "notes": "• 0.43.2: підсумок гри після перезапуску Hearthstone; точніший бій зі звірами",
+ "sig": "7882678e95f2924b5d69e9f085ffee65effd06ac695b697fe6f231b9ce14f2b821abcea3a9f2525d1d5538b28b1c993b9e7e7aa25b6fbcdaa03f1668d53c9605"
 }
