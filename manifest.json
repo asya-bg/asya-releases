@@ -1,7 +1,7 @@
 {
- "version": "0.45.3",
- "sha256": "54f3d42eefea68c4fbce46e5467512766698719a1db8d3679a288aa1bb873be0",
- "size": 4568784,
- "notes": "• 0.45.3: точніший прогноз бою на новому патчі",
- "sig": "fe5726f3ec609c8e2557067ae674727270519c91e576988266a402d63df585dbf92e62805af42dc1e14afb2a1a5d3ec71779ac5efc5df894cedbbbbdbe63500d"
+ "version": "0.45.4",
+ "sha256": "4db818a630c39f458103c21f5b5a93675666b20fffbd0d3aa394651cb5801b23",
+ "size": 4572455,
+ "notes": "• 0.45.4: чесна перевірка змін: друзі діляться на дві групи",
+ "sig": "4ec1705195acdbe51b409ebf7c7854cb1e00a993c07fd1a8e7e402506d343017360725603d91eeb1bf12ec76dda35bae4a167545bddd6d2f3d0cc6a58c563a03"
 }
