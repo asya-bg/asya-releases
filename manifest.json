@@ -1,7 +1,7 @@
 {
- "version": "0.47.2",
- "sha256": "c1c33d07836a91801a4f4f1d5e3024af003705cc3dc6f98dcce21efad5e815e0",
- "size": 4658345,
- "notes": "• 0.47.2: збій симулятора бою, 20 нових звітів",
- "sig": "5cf95f0ab5dc3e8f921f05f43acd31407dac6358b98788a56ddbe34290587a56a4ffb6b56ae1c85a23ac7c979d846fb33d60a2111b219c786a539267bfaf6908"
+ "version": "0.47.3",
+ "sha256": "9ee68f898bcf51795272b1feffa88642b6e4679fe6b019114288b2dccabb58a7",
+ "size": 4669071,
+ "notes": "• 0.47.3: цілі для столу, точний облік покупок, Tainted Tormentor (за розбором друга)",
+ "sig": "2ba769a14c35359949415e2be8e2c0b0af83610cada2be0fca6916acdd2ff2f392b4b8d953ae6cb490d09267c12f34782d8ee1842d47ca323331cfe78658ff07"
 }
