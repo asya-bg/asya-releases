@@ -1,7 +1,7 @@
 {
- "version": "0.47.5",
- "sha256": "c2778a0d3a7586e89c4d2da6f939f58d8dbe0726ff87b4e11fbc7e9252cbe8ec",
- "size": 4679219,
- "notes": "• 0.47.5: компактний режим «лише головне»",
- "sig": "6cc9e386dc3928165f5227df951061cd5e37ab3ed24fe0f7bd9743ee68461afaf1fe22d9fb6860011e7db56fa498e0491308acbd4ba0f625eb78d5541028d106"
+ "version": "0.47.6",
+ "sha256": "89ca23f48a6e12b60a611e9f045fed907e2bc82689ee459f351e04d1f3c1f26b",
+ "size": 4680915,
+ "notes": "• 0.47.6: пояснення, коли бій не врятувати; дві нові сили героїв",
+ "sig": "c3a9bf2e72fa2e567b41be5be1a1d7db1a365e6f94740860da5a3ba8c58ca8d4d511370daae8cc7db428bb252e4c4674d05234745407b2579c68d680be3c900b"
 }
