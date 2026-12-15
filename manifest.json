@@ -1,7 +1,7 @@
 {
- "version": "0.48.0",
- "sha256": "0d7c8064c3cca871de0af203dfa3a42293a915be1f76f7d49d4b0307a3129f20",
- "size": 4659036,
- "notes": "• 0.48.0: патч 37.2.2 і нова мета",
- "sig": "0f5aeffe3b035f30be1517352d1bcddb45b2aa33c21871521d31adc518d2c135c05945db503e3f03b4a76fb67fddcfb76007e6508b2628cab2c39a0c49493a0e"
+ "version": "0.48.1",
+ "sha256": "222105edc8065e8d63c15dc820ddc2ff624e7c87a2066ab7eb521ff87539d930",
+ "size": 4661535,
+ "notes": "• 0.48.1: симулятор: п'ять бойових ефектів, яких він не знав",
+ "sig": "25d25ef3a40bdcc6a09b71e03c1229fd962754d3017ec74410e00e1ea18a2ad481707c6b0ee8539d950d8f280743df0f190dfab0858ad166dfce322a5427c60d"
 }
