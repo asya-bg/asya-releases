@@ -1,7 +1,7 @@
 {
- "version": "0.47.6",
- "sha256": "89ca23f48a6e12b60a611e9f045fed907e2bc82689ee459f351e04d1f3c1f26b",
- "size": 4680915,
- "notes": "• 0.47.6: пояснення, коли бій не врятувати; дві нові сили героїв",
- "sig": "c3a9bf2e72fa2e567b41be5be1a1d7db1a365e6f94740860da5a3ba8c58ca8d4d511370daae8cc7db428bb252e4c4674d05234745407b2579c68d680be3c900b"
+ "version": "0.48.0",
+ "sha256": "0d7c8064c3cca871de0af203dfa3a42293a915be1f76f7d49d4b0307a3129f20",
+ "size": 4659036,
+ "notes": "• 0.48.0: патч 37.2.2 і нова мета",
+ "sig": "0f5aeffe3b035f30be1517352d1bcddb45b2aa33c21871521d31adc518d2c135c05945db503e3f03b4a76fb67fddcfb76007e6508b2628cab2c39a0c49493a0e"
 }
