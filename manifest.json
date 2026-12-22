@@ -1,7 +1,7 @@
 {
- "version": "0.49.0",
- "sha256": "03a2b3c4375b77cc9ca03fa30cde68d5cbd285beba57f7df5ec978450d1b8502",
- "size": 4701913,
- "notes": "• 0.49.0: точніший прогноз пізніх боїв",
- "sig": "b38a56010ad798a9ed61a72b9a24260da55ff098ebe746d697230a2fa19facf234036bb9e632fb28e1dd3bda456c0b7755698187ff8428ea3262dcc15b3a8808"
+ "version": "0.50.0",
+ "sha256": "9987c76cafeb17129c014daf13f29defc368b9d03c66e19b19695061dc86b3e3",
+ "size": 4729455,
+ "notes": "• 0.50.0: рівень таверни й покупки, як у сильних гравців (перевірка «leveling», варіант B)",
+ "sig": "bb8247fea9bc4b81babf28ad58034fbf1abb3fef03f1a8f71de83375f7bc7fa20f04e17498cd0be8562b78e10445d10b1cea9a436e4b925208d92a819e6af400"
 }
