@@ -1,7 +1,7 @@
 {
- "version": "0.48.1",
- "sha256": "222105edc8065e8d63c15dc820ddc2ff624e7c87a2066ab7eb521ff87539d930",
- "size": 4661535,
- "notes": "• 0.48.1: симулятор: п'ять бойових ефектів, яких він не знав",
- "sig": "25d25ef3a40bdcc6a09b71e03c1229fd962754d3017ec74410e00e1ea18a2ad481707c6b0ee8539d950d8f280743df0f190dfab0858ad166dfce322a5427c60d"
+ "version": "0.49.0",
+ "sha256": "03a2b3c4375b77cc9ca03fa30cde68d5cbd285beba57f7df5ec978450d1b8502",
+ "size": 4701913,
+ "notes": "• 0.49.0: точніший прогноз пізніх боїв",
+ "sig": "b38a56010ad798a9ed61a72b9a24260da55ff098ebe746d697230a2fa19facf234036bb9e632fb28e1dd3bda456c0b7755698187ff8428ea3262dcc15b3a8808"
 }
